@@ -13,7 +13,7 @@ Built for [Pollinations quest #24039](https://github.com/pollinations/pollinatio
 - The learner grades the explanation and can give one correction; Pippin tries again.
 - No account, lesson, transcript, or correction is stored by the app.
 
-**Live:** _add GitHub Pages URL after deploy_
+**Live:** https://measurerain-hash.github.io/teach-it-back/
 
 ## Run locally
 

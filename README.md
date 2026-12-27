@@ -2,7 +2,7 @@
 
 # Teach It Back
 
-**Teach a curious AI pupil something you know.** Pick one small thing — a reef knot, a card game, a word from your dialect, how to read a map. Explain it in your own words. Pippin asks questions, then tries to explain it back. You decide whether it got it.
+**Teach a curious AI pupil something you know.** Pick one small thing — a reef knot, a card game, a word from your dialect, how to read a map. Explain it in your own words. Pippin asks questions, explains it back, and then tries the idea in a new situation. You decide whether it got it and correct it when it doesn't.
 
 Built for [Pollinations quest #24039](https://github.com/pollinations/pollinations/issues/24039).
 
@@ -10,7 +10,9 @@ Built for [Pollinations quest #24039](https://github.com/pollinations/pollinatio
 
 - The learner writes a short lesson.
 - A Pollinations text model plays Pippin: one focused question at a time, then an explanation in its own words.
-- The learner grades the explanation and can give one correction; Pippin tries again.
+- When the learner says the explanation landed, Pippin has to **use the idea in a new, concrete situation** that was not discussed.
+- The learner grades both the explanation and the new-situation attempt, can give one correction, and Pippin tries again. Correcting the explanation leads back to a new-situation attempt; correcting the application reruns the application.
+- Player answers and corrections are added to the transcript only after the model request succeeds, so retrying a failed request does not duplicate the learner's text.
 - No account, lesson, transcript, or correction is stored by the app.
 
 **Live:** https://measurerain-hash.github.io/teach-it-back/
@@ -34,8 +36,8 @@ Only the lesson, questions, answers, and corrections are sent to the text model.
 ## Files
 
 ```
-index.html   the page and the lesson flow
-app.js       the pupil loop and Pollinations model calls
+index.html   the page, lesson flow, verdict and completion panels
+app.js       the pupil loop, explanation, new-situation transfer and corrections
 style.css    responsive editorial layout
 ```
 

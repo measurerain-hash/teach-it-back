@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Teach It Back — a curious AI pupil</title>
-<meta name="description" content="Teach a curious AI pupil something you know, answer its questions, and see it explain the idea back. Built on Pollinations.">
+<meta name="description" content="Teach a curious AI pupil something you know, answer its questions, see it explain the idea back and use it in a new situation. Built on Pollinations.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -16,7 +16,7 @@
   <div class="intro">
     <p class="eyebrow">A tiny learning experiment</p>
     <h1>Teach a curious pupil<br><em>something you know.</em></h1>
-    <p class="lede">Pick one small thing — a knot, a card game, a word from your dialect, a way to read a map. Teach it in your own words. The pupil asks questions, then tries to explain it back. You decide whether it got it.</p>
+    <p class="lede">Pick one small thing — a knot, a card game, a word from your dialect, a way to read a map. Teach it in your own words. The pupil asks questions, explains it back, and then tries the idea in a new situation. You decide whether it got it — and correct it when it doesn't.</p>
   </div>
 </header>
 
@@ -64,19 +64,24 @@
       </div>
     </div>
     <div id="verdict" class="verdict" hidden>
-      <p class="step">03 · did it land?</p>
-      <h2>Did Pippin get it?</h2>
+      <p id="verdict-step" class="step">03 · did it land?</p>
+      <h2 id="verdict-title">Did Pippin get it?</h2>
       <div class="actions">
         <button id="got-it" class="primary" type="button">Yes, it got it</button>
         <button id="not-quite" class="quiet" type="button">Not quite — try again</button>
       </div>
       <label id="correction-box" class="field" hidden>
-        <span>What did it miss?</span>
+        <span id="correction-label">What did it miss?</span>
         <textarea id="correction" rows="3" maxlength="600" placeholder="Give it one correction or a better example."></textarea>
       </label>
       <div id="correction-actions" class="actions" hidden>
         <button id="revise" class="primary" type="button">Give it another try</button>
       </div>
+    </div>
+    <div id="completion" class="completion" hidden>
+      <p class="step">lesson complete</p>
+      <h2>Pippin can use it somewhere new.</h2>
+      <p id="completion-copy"></p>
     </div>
   </section>
 
@@ -88,7 +93,7 @@
     <div class="how-grid">
       <p><b>You teach.</b> No curriculum and no scores. Choose something you can explain without looking it up.</p>
       <p><b>It asks.</b> The pupil asks one focused question at a time, so you notice what your explanation skipped.</p>
-      <p><b>It tries.</b> Then it explains your idea back. You are the judge — not the model.</p>
+      <p><b>It tries.</b> Then it explains your idea back and uses it in a new situation. You are the judge — not the model — and you can correct either attempt.</p>
     </div>
   </section>
 </main>

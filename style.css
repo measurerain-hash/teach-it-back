@@ -11,6 +11,7 @@
 }
 
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }
 
 html { background: var(--paper); }
 
@@ -137,7 +138,8 @@ button:disabled { cursor: wait; opacity: 0.55; transform: none; }
 .learner-turn .bubble { border-bottom-right-radius: 5px; background: #efe3d3; }
 
 .answer-box { border-top: 1px solid var(--line); margin-top: 10px; padding-top: 4px; }
-.verdict { border-top: 1px solid var(--line); margin-top: 22px; padding-top: 24px; }
+.verdict, .completion { border-top: 1px solid var(--line); margin-top: 22px; padding-top: 24px; }
+.completion p:last-child { margin: 0; color: var(--muted); }
 .correction-box { margin-top: 16px; }
 
 .how { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 34px; margin-top: 22px; padding: clamp(22px, 4vw, 42px); }
